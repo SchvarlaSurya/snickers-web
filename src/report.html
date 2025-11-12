@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SNICKERS - Report</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-gray-950 min-h-screen text-white font-sans">
+  <header class="bg-gray-900 border-b border-blue-600/50 p-4 sticky top-0 z-20 shadow-xl shadow-gray-950/50">
+    <div class="max-w-4xl mx-auto flex justify-between items-center">
+      <h1 class="text-3xl font-extrabold text-blue-500 tracking-wider">SNICKERS</h1>
+      <div class="space-x-8 flex items-center">
+        <a href="dashboard.html" class="text-xl text-gray-400 hover:text-white transition duration-200">Dashboard</a>
+                <span class="text-xl font-bold text-blue-500 border-b-2 border-blue-500 pb-1">Report</span>
+        <button onclick="localStorage.clear();location.href='index.html'" class="text-xl text-red-500 hover:text-red-400 transition duration-200">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto p-8 pt-12">
+    <div class="bg-gray-900 p-12 rounded-xl shadow-2xl shadow-blue-500/10 border border-gray-800">
+      <h2 class="text-3xl font-bold text-center mb-10 text-blue-400 tracking-wide uppercase">BUAT LAPORAN</h2>
+      
+              <input id="r" placeholder="Nama Reporter" class="w-full p-4 bg-gray-950 border border-gray-700 rounded-md mb-4 text-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-300">
+      
+              <input id="t" type="date" class="w-full p-4 bg-gray-950 border border-gray-700 rounded-md mb-4 text-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-300">
+      
+      <input id="j" type="number" placeholder="Jumlah Terjual" class="w-full p-4 bg-gray-950 border border-gray-700 rounded-md mb-8 text-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-300">
+      
+              <button onclick="simpan()" class="w-full py-4 bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white font-bold text-xl rounded-md transition duration-300 transform hover:scale-[1.01] shadow-lg shadow-blue-600/40 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900">
+        SIMPAN LAPORAN
+      </button>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
